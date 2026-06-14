@@ -1,0 +1,130 @@
+[
+  {
+    "chunk_id": "asthma-nhlbi-overview",
+    "disease": "Asthma",
+    "source_title": "NHLBI - Asthma",
+    "source_url": "https://www.nhlbi.nih.gov/health/asthma",
+    "source_type": "curated-summary",
+    "text": "Asthma is a chronic airway disease with variable airway narrowing and inflammation. Clinical correlation often focuses on episodic wheeze, cough, chest tightness, breathlessness, triggers, and objective lung-function testing such as spirometry."
+  },
+  {
+    "chunk_id": "asthma-clinical-next-step",
+    "disease": "Asthma",
+    "source_title": "NHLBI - Asthma Diagnosis",
+    "source_url": "https://www.nhlbi.nih.gov/health/asthma/diagnosis",
+    "source_type": "curated-summary",
+    "text": "A sound-based asthma prediction should be treated as a screening clue only. A clinician typically combines symptoms, exam findings, history of triggers, medication response, and pulmonary function testing before making a diagnosis."
+  },
+  {
+    "chunk_id": "bronchiectasis-nhlbi-overview",
+    "disease": "Bronchiectasis",
+    "source_title": "NHLBI - Bronchiectasis",
+    "source_url": "https://www.nhlbi.nih.gov/health/bronchiectasis",
+    "source_type": "curated-summary",
+    "text": "Bronchiectasis involves abnormal widening and damage of airways, often associated with chronic cough, mucus production, recurrent infections, and abnormal breath sounds. Confirmation generally requires clinical evaluation and imaging rather than sound classification alone."
+  },
+  {
+    "chunk_id": "bronchiectasis-clinical-next-step",
+    "disease": "Bronchiectasis",
+    "source_title": "NHLBI - Bronchiectasis Treatment",
+    "source_url": "https://www.nhlbi.nih.gov/health/bronchiectasis/treatment",
+    "source_type": "curated-summary",
+    "text": "When bronchiectasis is suspected, clinical next steps may include pulmonology review, chest imaging, sputum assessment when infection is suspected, airway-clearance planning, and evaluation for underlying causes."
+  },
+  {
+    "chunk_id": "bronchiolitis-cdc-rsv",
+    "disease": "Bronchiolitis",
+    "source_title": "CDC - RSV",
+    "source_url": "https://www.cdc.gov/rsv/about/index.html",
+    "source_type": "curated-summary",
+    "text": "Bronchiolitis is commonly linked with viral lower-airway infection, especially RSV in infants and young children. Symptoms can include cough, wheeze, fast breathing, feeding difficulty, and increased work of breathing."
+  },
+  {
+    "chunk_id": "bronchiolitis-triage",
+    "disease": "Bronchiolitis",
+    "source_title": "CDC - RSV Symptoms and Care",
+    "source_url": "https://www.cdc.gov/rsv/about/symptoms.html",
+    "source_type": "curated-summary",
+    "text": "A bronchiolitis-like sound prediction needs symptom and age context. Urgent evaluation is important if breathing is difficult, oxygen is low, dehydration is possible, or the patient is an infant or medically vulnerable."
+  },
+  {
+    "chunk_id": "copd-nhlbi-overview",
+    "disease": "COPD",
+    "source_title": "NHLBI - COPD",
+    "source_url": "https://www.nhlbi.nih.gov/health/copd",
+    "source_type": "curated-summary",
+    "text": "COPD is a chronic obstructive lung disease pattern in which airflow limitation can cause shortness of breath, chronic cough, mucus production, wheeze, and prolonged expiration. Respiratory sound features may support suspicion but cannot confirm COPD."
+  },
+  {
+    "chunk_id": "copd-spirometry",
+    "disease": "COPD",
+    "source_title": "NHLBI - COPD Diagnosis",
+    "source_url": "https://www.nhlbi.nih.gov/health/copd/diagnosis",
+    "source_type": "curated-summary",
+    "text": "COPD diagnosis generally depends on clinical history, risk exposure, examination, and spirometry or other lung-function testing. A high-confidence model result should recommend medical review rather than self-treatment."
+  },
+  {
+    "chunk_id": "healthy-normal-breath-sounds",
+    "disease": "Healthy",
+    "source_title": "NCBI Bookshelf - Clinical Methods: Chest Examination",
+    "source_url": "https://www.ncbi.nlm.nih.gov/books/NBK361/",
+    "source_type": "curated-summary",
+    "text": "Normal breath sounds are interpreted in context of location, intensity, timing, and the absence of added sounds such as wheezes or crackles. A healthy model output does not rule out disease if symptoms or risk factors are present."
+  },
+  {
+    "chunk_id": "healthy-clinical-context",
+    "disease": "Healthy",
+    "source_title": "NHLBI - Tests for Lung Disease",
+    "source_url": "https://www.nhlbi.nih.gov/health/lung-tests",
+    "source_type": "curated-summary",
+    "text": "If a recording is classified as healthy but the person has breathlessness, chest pain, fever, low oxygen, or persistent cough, standard clinical assessment and lung testing may still be appropriate."
+  },
+  {
+    "chunk_id": "lrti-bronchitis-pneumonia-context",
+    "disease": "LRTI",
+    "source_title": "CDC - Chest Cold (Acute Bronchitis)",
+    "source_url": "https://www.cdc.gov/antibiotic-use/about/bronchitis.html",
+    "source_type": "curated-summary",
+    "text": "Lower respiratory tract infection is a broad category that can involve the airways or lung tissue. Cough, sputum, fever, wheeze, chest discomfort, and breathlessness require clinical context to distinguish bronchitis, pneumonia, bronchiolitis, or other conditions."
+  },
+  {
+    "chunk_id": "lrti-red-flags",
+    "disease": "LRTI",
+    "source_title": "CDC - Pneumonia",
+    "source_url": "https://www.cdc.gov/pneumonia/index.html",
+    "source_type": "curated-summary",
+    "text": "For a lower-respiratory-infection prediction, urgent review is appropriate when there is difficulty breathing, chest pain, persistent high fever, confusion, dehydration, low oxygen, or symptoms in a high-risk patient."
+  },
+  {
+    "chunk_id": "pneumonia-nhlbi-overview",
+    "disease": "Pneumonia",
+    "source_title": "NHLBI - Pneumonia",
+    "source_url": "https://www.nhlbi.nih.gov/health/pneumonia",
+    "source_type": "curated-summary",
+    "text": "Pneumonia is infection or inflammation involving air sacs in the lungs. Clinical suspicion can include cough, fever, chills, chest pain, shortness of breath, abnormal oxygen levels, and focal findings on examination or imaging."
+  },
+  {
+    "chunk_id": "pneumonia-clinical-next-step",
+    "disease": "Pneumonia",
+    "source_title": "NHLBI - Pneumonia Diagnosis",
+    "source_url": "https://www.nhlbi.nih.gov/health/pneumonia/diagnosis",
+    "source_type": "curated-summary",
+    "text": "A pneumonia-like acoustic prediction should lead to clinical assessment when symptoms fit. Clinicians may use examination, pulse oximetry, chest imaging, and microbiology testing to decide whether pneumonia is present and how to treat it."
+  },
+  {
+    "chunk_id": "urti-cdc-common-cold",
+    "disease": "URTI",
+    "source_title": "CDC - Common Cold",
+    "source_url": "https://www.cdc.gov/common-cold/about/index.html",
+    "source_type": "curated-summary",
+    "text": "Upper respiratory tract infections commonly involve nasal congestion, runny nose, sore throat, sneezing, and cough. Lung-sound changes may be mild or absent unless there is lower-airway involvement or another condition."
+  },
+  {
+    "chunk_id": "urti-rhinovirus",
+    "disease": "URTI",
+    "source_title": "CDC - Rhinoviruses",
+    "source_url": "https://www.cdc.gov/rhinoviruses/about/",
+    "source_type": "curated-summary",
+    "text": "Many URTIs are viral and improve with supportive care. Medical review is important if symptoms worsen, last longer than expected, include breathing difficulty, or suggest pneumonia, asthma exacerbation, or another lower-airway process."
+  }
+]
